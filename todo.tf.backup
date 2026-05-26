@@ -1,0 +1,11 @@
+#use different type constraints - list, map(object), tuple, etc..
+
+#use data block to fetch existing resource group
+
+#use of dynamic expression, for_each loop
+
+#use of count
+
+#use of random string for storage account name
+
+#create a resource group having only lower case, no special character, no uppercase, no space
